@@ -1,0 +1,45 @@
+"FirstResponder" = {ACTIONS = {}; OUTLETS = {}; SUPERCLASS = NSObject; };
+"MathematischesPendel" = {
+    ACTIONS = {}; 
+    OUTLETS = {beschleunigung = id; color0 = id; color1 = id; laenge = id; }; 
+    SUPERCLASS = NSObject; 
+};
+"Simulation3" = {
+    ACTIONS = {}; 
+    OUTLETS = {
+        alpha = id; 
+        beta = id; 
+        color0 = id; 
+        ctransistor = id; 
+        omega = id; 
+        rlast = id; 
+        rsperr = id; 
+        rtransistor = id; 
+        uamplitude = id; 
+        uknick = id; 
+        unull = id; 
+        ustab = id; 
+    }; 
+    SUPERCLASS = Object; 
+};
+"SimulationView" = {
+    ACTIONS = {
+        "resetSimulation:" = id; 
+        "simulationButtonPressed:" = id; 
+        "windowDidDeminiaturize:" = id; 
+        "windowDidMiniaturize:" = id; 
+        "windowWillClose:" = id; 
+    }; 
+    OUTLETS = {
+        documentWindow = id; 
+        simulationButton = id; 
+        simulationEpsilon = id; 
+        simulationManager = id; 
+        simulationSpeed = id; 
+        simulator = id; 
+        timeDelta = id; 
+        timeMax = id; 
+        yAxis = id; 
+    }; 
+    SUPERCLASS = NSView; 
+};

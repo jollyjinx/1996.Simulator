@@ -1,0 +1,49 @@
+{
+    APPCLASS = NSApplication; 
+    FILESTABLE = {
+        BUNDLES = (); 
+        CLASSES = (SimulationManager.m, SimulationView.m); 
+        FRAMEWORKS = (Foundation.framework, AppKit.framework); 
+        FRAMEWORKSEARCH = (
+            /NextLibrary/Frameworks/AppKit.framework, 
+            /NextLibrary/Frameworks/Foundation.framework
+        ); 
+        HEADERSEARCH = (); 
+        H_FILES = (SimulationManager.h, SimulationProtocols.h, SimulationView.h); 
+        INTERFACES = (Document.nib, Simulator.nib); 
+        LIBS = (); 
+        M_FILES = (); 
+        OTHER_LIBS = (); 
+        OTHER_LINKED = (Simulator_main.m); 
+        OTHER_SOURCES = (Makefile.preamble, Makefile, Makefile.postamble); 
+        SUBPROJECTS = (
+            Neuron.bproj, 
+            RungeKutta.bproj, 
+            Simulation1.bproj, 
+            Simulation2.bproj, 
+            Simulation3.bproj, 
+            Wassertanks.bproj
+        ); 
+        TOOLS = (); 
+    }; 
+    GENERATEMAIN = NO; 
+    LANGUAGE = English; 
+    LOCALIZABLE_FILES = {Document.nib = Document.nib; Simulator.nib = Simulator.nib; }; 
+    MAKEFILEDIR = "$(NEXT_ROOT)/NextDeveloper/Makefiles/pb_makefiles"; 
+    NEXTSTEP_BUILDTOOL = /bin/gnumake; 
+    NEXTSTEP_DOCUMENTEXTENSIONS = (
+        {Extension = integrator; Image = integrator.tiff; }, 
+        {Extension = simulator; Image = simulator.tiff; }
+    ); 
+    NEXTSTEP_INSTALLDIR = "$(HOME)/Apps"; 
+    NEXTSTEP_MAINNIB = Simulator; 
+    PDO_UNIX_INSTALLDIR = "$(HOME)/Apps"; 
+    PDO_UNIX_MAINNIB = Simulator; 
+    PROJECTNAME = Simulator; 
+    PROJECTTYPE = Application; 
+    PROJECTVERSION = 2.6; 
+    SYSTEMEXTENSIONS = (); 
+    WINDOWS_BUILDTOOL = $NEXT_ROOT/NextDeveloper/Executables/make; 
+    WINDOWS_INSTALLDIR = "$(HOME)/Apps"; 
+    WINDOWS_MAINNIB = Simulator; 
+}

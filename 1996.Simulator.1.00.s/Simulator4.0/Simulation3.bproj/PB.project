@@ -1,0 +1,21 @@
+{
+    BUNDLE_EXTENSION = simulator; 
+    DOCICONFILES = (); 
+    FILESTABLE = {
+        BUNDLES = (); 
+        CLASSES = (Simulation3.m); 
+        FRAMEWORKS = (Foundation.framework); 
+        H_FILES = (Simulation3.h, SimulationProtocols.h); 
+        INTERFACES = (Simulation3.nib); 
+        LIBS = (); 
+        OTHER_SOURCES = (Makefile.preamble, Makefile, Makefile.postamble); 
+        SUBPROJECTS = (); 
+        TOOLS = (); 
+    }; 
+    GENERATEMAIN = YES; 
+    LANGUAGE = English; 
+    LOCALIZABLE_FILES = {}; 
+    PROJECTNAME = Simulation3; 
+    PROJECTTYPE = Bundle; 
+    PROJECTVERSION = 2.5; 
+}

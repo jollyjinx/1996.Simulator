@@ -1,0 +1,22 @@
+{
+    BUNDLE_EXTENSION = simulator; 
+    DOCICONFILES = (); 
+    FILESTABLE = {
+        BUNDLES = (); 
+        CLASSES = (Neuron.m, TunnelDiode.m, Spline.m); 
+        FRAMEWORKS = (Foundation.framework); 
+        H_FILES = (Neuron.h, SimulationProtocols.h, TunnelDiode.h, Spline.h); 
+        INTERFACES = (Neuron.nib); 
+        LIBS = (); 
+        OTHER_RESOURCES = (TunnelDiode.spline); 
+        OTHER_SOURCES = (Makefile.preamble, Makefile, Makefile.postamble); 
+        SUBPROJECTS = (); 
+        TOOLS = (); 
+    }; 
+    GENERATEMAIN = YES; 
+    LANGUAGE = English; 
+    LOCALIZABLE_FILES = {}; 
+    PROJECTNAME = Neuron; 
+    PROJECTTYPE = Bundle; 
+    PROJECTVERSION = 2.5; 
+}

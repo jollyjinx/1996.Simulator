@@ -1,0 +1,21 @@
+{
+    BUNDLE_EXTENSION = simulator; 
+    DOCICONFILES = (); 
+    FILESTABLE = {
+        BUNDLES = (); 
+        CLASSES = (Wassertanks.m); 
+        FRAMEWORKS = (Foundation.framework); 
+        H_FILES = (SimulationProtocols.h, Wassertanks.h); 
+        INTERFACES = (Wassertanks.nib); 
+        LIBS = (); 
+        OTHER_SOURCES = (Makefile.preamble, Makefile, Makefile.postamble); 
+        SUBPROJECTS = (); 
+        TOOLS = (); 
+    }; 
+    GENERATEMAIN = YES; 
+    LANGUAGE = English; 
+    LOCALIZABLE_FILES = {}; 
+    PROJECTNAME = Wassertanks; 
+    PROJECTTYPE = Bundle; 
+    PROJECTVERSION = 2.5; 
+}

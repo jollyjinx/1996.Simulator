@@ -1,0 +1,68 @@
+Simulation1 = {
+    ACTIONS = {}; 
+    OUTLETS = {
+	alpha = alpha; 
+	cLade = cLade; 
+	cSieb = cSieb; 
+	omega = omega; 
+	rLade = rLade; 
+	rSieb = rSieb; 
+	rSperr = rSperr; 
+	uAmplitude = uAmplitude; 
+	uKnick = uKnick; 
+	uNull = uNull; 
+    }; 
+    SUPERCLASS = Object; 
+};
+SimulationView = {
+    ACTIONS = {
+	"resetSimulation:" = "resetSimulation:"; 
+	"simulationButtonPressed:" = "simulationButtonPressed:"; 
+	"windowDidDeminiaturize:" = "windowDidDeminiaturize:"; 
+	"windowDidMiniaturize:" = "windowDidMiniaturize:"; 
+	"windowWillClose:" = "windowWillClose:"; 
+    }; 
+    OUTLETS = {
+	documentWindow = documentWindow; 
+	simulationButton = simulationButton; 
+	simulationEpsilon = simulationEpsilon; 
+	simulationManager = simulationManager; 
+	simulationSpeed = simulationSpeed; 
+	simulator = simulator; 
+	timeDelta = timeDelta; 
+	timeMax = timeMax; 
+	yAxis = yAxis; 
+    }; 
+    SUPERCLASS = View; 
+};
+FirstResponder = {ACTIONS = {}; SUPERCLASS = Object; };
+Wassertanks = {
+    ACTIONS = {}; 
+    OUTLETS = {
+	color0 = color0; 
+	color1 = color1; 
+	gravitation = gravitation; 
+	grundflaeche = grundflaeche; 
+	rohrquerschnitt = rohrquerschnitt; 
+	zufluss = zufluss; 
+    }; 
+    SUPERCLASS = Object; 
+};
+Gleichrichter = {
+    ACTIONS = {}; 
+    OUTLETS = {
+	alpha = alpha; 
+	cLade = cLade; 
+	cSieb = cSieb; 
+	color1 = color1; 
+	color2 = color2; 
+	omega = omega; 
+	rLade = rLade; 
+	rSieb = rSieb; 
+	rSperr = rSperr; 
+	uAmplitude = uAmplitude; 
+	uKnick = uKnick; 
+	uNull = uNull; 
+    }; 
+    SUPERCLASS = Object; 
+};

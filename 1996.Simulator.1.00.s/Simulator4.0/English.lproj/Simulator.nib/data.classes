@@ -1,0 +1,11 @@
+SimulationView = {OUTLETS = {xaxis = xaxis; yaxis = yaxis; }; SUPERCLASS = View; };
+FirstResponder = {ACTIONS = {}; SUPERCLASS = Object; };
+SimulationManager = {
+    ACTIONS = {
+	"openIntegrator:" = "openIntegrator:"; 
+	"openSimulation:" = "openSimulation:"; 
+	"simulationDidFinish:" = "simulationDidFinish:"; 
+    }; 
+    OUTLETS = {}; 
+    SUPERCLASS = Object; 
+};

@@ -1,0 +1,54 @@
+"Neuron" = {
+    ACTIONS = {}; 
+    OUTLETS = {
+        c1 = id; 
+        color0 = id; 
+        lambda1Neuron = id; 
+        lambda2Neuron = id; 
+        rBasis = id; 
+        rButtonmatrix = id; 
+        rValuematrix = id; 
+        uBasis = id; 
+        uNeuron = id; 
+    }; 
+    SUPERCLASS = NSObject; 
+};
+"SimulationView" = {
+    ACTIONS = {
+        "resetSimulation:" = id; 
+        "simulationButtonPressed:" = id; 
+        "windowDidDeminiaturize:" = id; 
+        "windowDidMiniaturize:" = id; 
+        "windowWillClose:" = id; 
+    }; 
+    OUTLETS = {
+        documentWindow = id; 
+        simulationButton = id; 
+        simulationEpsilon = id; 
+        simulationManager = id; 
+        simulationSpeed = id; 
+        simulator = id; 
+        timeDelta = id; 
+        timeMax = id; 
+        yAxis = id; 
+    }; 
+    SUPERCLASS = NSView; 
+};
+"Simulation1" = {
+    ACTIONS = {}; 
+    OUTLETS = {
+        alpha = id; 
+        clast = id; 
+        color0 = id; 
+        color1 = id; 
+        cvor = id; 
+        omega = id; 
+        rlast = id; 
+        rsperr = id; 
+        rvor = id; 
+        uamplitude = id; 
+        uknick = id; 
+    }; 
+    SUPERCLASS = Object; 
+};
+"FirstResponder" = {ACTIONS = {}; CATEGORY = LocalActions; OUTLETS = {}; };

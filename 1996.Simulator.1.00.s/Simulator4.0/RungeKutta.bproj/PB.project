@@ -1,0 +1,20 @@
+{
+    BUNDLE_EXTENSION = integrator; 
+    DOCICONFILES = (); 
+    FILESTABLE = {
+        BUNDLES = (); 
+        CLASSES = (RungeKutta.m); 
+        FRAMEWORKS = (Foundation.framework); 
+        H_FILES = (RungeKutta.h, SimulationProtocols.h); 
+        LIBS = (); 
+        OTHER_SOURCES = (Makefile.preamble, Makefile, Makefile.postamble); 
+        SUBPROJECTS = (); 
+        TOOLS = (); 
+    }; 
+    GENERATEMAIN = YES; 
+    LANGUAGE = English; 
+    LOCALIZABLE_FILES = {}; 
+    PROJECTNAME = RungeKutta; 
+    PROJECTTYPE = Bundle; 
+    PROJECTVERSION = 2.5; 
+}

@@ -1,0 +1,32 @@
+"SimulationView" = {
+    ACTIONS = {
+        "resetSimulation:" = id; 
+        "simulationButtonPressed:" = id; 
+        "windowDidDeminiaturize:" = id; 
+        "windowDidMiniaturize:" = id; 
+        "windowWillClose:" = id; 
+    }; 
+    OUTLETS = {
+        documentWindow = id; 
+        simulationButton = id; 
+        simulationEpsilon = id; 
+        simulationManager = id; 
+        simulationSpeed = id; 
+        simulator = id; 
+        timeDelta = id; 
+        timeMax = id; 
+        yAxis = id; 
+    }; 
+    SUPERCLASS = NSView; 
+};
+"SimulationManager" = {
+    ACTIONS = {"openIntegrator:" = id; "openSimulation:" = id; "simulationDidFinish:" = id; }; 
+    OUTLETS = {
+        loadingIntegrator = id; 
+        loadingSimulator = id; 
+        simulationParameterWindow = id; 
+        simulationViewWindow = id; 
+    }; 
+    SUPERCLASS = Object; 
+};
+"FirstResponder" = {ACTIONS = {}; CATEGORY = LocalActions; OUTLETS = {}; };

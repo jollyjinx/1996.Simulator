@@ -1,0 +1,40 @@
+FirstResponder = {ACTIONS = {}; SUPERCLASS = Object; };
+SimulationView = {
+    ACTIONS = {
+	"resetSimulation:" = "resetSimulation:"; 
+	"simulationButtonPressed:" = "simulationButtonPressed:"; 
+	"windowDidDeminiaturize:" = "windowDidDeminiaturize:"; 
+	"windowDidMiniaturize:" = "windowDidMiniaturize:"; 
+	"windowWillClose:" = "windowWillClose:"; 
+    }; 
+    OUTLETS = {
+	documentWindow = documentWindow; 
+	simulationButton = simulationButton; 
+	simulationEpsilon = simulationEpsilon; 
+	simulationManager = simulationManager; 
+	simulationSpeed = simulationSpeed; 
+	simulator = simulator; 
+	timeDelta = timeDelta; 
+	timeMax = timeMax; 
+	yAxis = yAxis; 
+    }; 
+    SUPERCLASS = View; 
+};
+Simulation3 = {
+    ACTIONS = {}; 
+    OUTLETS = {
+	alpha = alpha; 
+	beta = beta; 
+	color0 = color0; 
+	ctransistor = ctransistor; 
+	omega = omega; 
+	rlast = rlast; 
+	rsperr = rsperr; 
+	rtransistor = rtransistor; 
+	uamplitude = uamplitude; 
+	uknick = uknick; 
+	unull = unull; 
+	ustab = ustab; 
+    }; 
+    SUPERCLASS = Object; 
+};

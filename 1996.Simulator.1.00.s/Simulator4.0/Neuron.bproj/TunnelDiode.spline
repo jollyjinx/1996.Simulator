@@ -1,0 +1,9 @@
+{                        /* TunnelDiode.spline */
+    "-0.97" = "-14.0";   /* Die hier dargestellten Werte    */
+    "0.0" = "0.0";       /* werden erst unter Laufzeit aus  */
+    "1.004" = "13.92";   /* diesem File eingelesen.         */
+    "1.300" = "14.38";   /* Syntax : xvalue = yvalue        */
+    "1.640" = "13.81";   /* Kommentare wie dargestellt ein- */
+    "5.620" = "3.39";    /* binden.                         */
+    "8.660" = "15.39"; 
+}
